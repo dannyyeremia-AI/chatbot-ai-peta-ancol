@@ -1,0 +1,9 @@
+1. Masukkan API Key pada app_peta_ancol.py (buka : https://aistudio.google.com/)
+2. Jalankan via streamlit
+syntax = streamlit run app_peta_ancol
+3. Masukkan pertanyaan
+Berikut pertanyaan yang dapat di coba :
+  + Ada apa saja di ancol ?
+  + Bagaimana cara ke dufan ?
+  + Jika ingin ke pulau seribu, saya harus kemana ?
+  + Transportasi apa saja yang ada di ancol ?
